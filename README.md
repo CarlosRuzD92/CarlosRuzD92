@@ -1,10 +1,10 @@
 # 👋 ¡Hola! Soy Carlos Ruz Domingo
 
-🎓 Estudiante de Desarrollo de Aplicaciones Multiplataforma (FP online JE – UOC, finalización prevista en 2026)  
+🎓 Desarrollo de Aplicaciones Multiplataforma (FP online JE – UOC)  
 
-💻 Desarrollador Backend (Java)
+💻 Junior FullStack Developer
 
-🌐 Stack actual: Java · Spring Boot · Spring Security · MongoDB · Kafka · Docker
+🌐 Stack actual: Kotlin · Ktor
 
 📍 Badalona (Barcelona), España  
 
@@ -16,12 +16,7 @@
 
 ## 🚀 Sobre mí
 
-Desarrollador backend en formación con enfoque en Java y Spring Boot.  
-
-Actualmente estoy finalizando el CFGS de Desarrollo de Aplicaciones Multiplataforma (DAM) y desarrollando proyectos propios para reforzar conocimientos en microservicios, APIs REST y arquitectura backend.  
-
-Interesado en seguir creciendo en entornos profesionales donde pueda aplicar y ampliar mis conocimientos.
-
+He finalizado el CFGS de Desarrollo de Aplicaciones Multiplataforma (DAM) y actualmente estoy trabajando como Junior FullStack Developer mientras sigo desarrollando proyectos propios para reforzar los conocimientos que voy adquiriendo.
 
 ---
 
@@ -130,4 +125,6 @@ Aplicación web con backend en Laravel orientada a la gestión de usuarios, prod
 
 ---
 
-📌 *Continuamente aprendiendo y mejorando en Java, abierto a oportunidades donde pueda seguir creciendo como desarrollador backend y aportar valor en equipos de desarrollo.*
+👨‍💻 Desarrollo profesional
+
+Actualmente estoy comenzando mi trayectoria profesional como Junior FullStack Developer, mientras continúo ampliando mis conocimientos en desarrollo backend.
