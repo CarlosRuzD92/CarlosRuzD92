@@ -12,13 +12,13 @@
 
 🔗 [GitHub](https://github.com/CarlosRuzD92) · [LinkedIn](https://www.linkedin.com/in/carlosruzd92/)
 
----
+
 
 ## 🚀 Sobre mí
 
 He finalizado el CFGS de Desarrollo de Aplicaciones Multiplataforma (DAM) y actualmente estoy trabajando como Junior FullStack Developer mientras sigo desarrollando proyectos propios para reforzar los conocimientos que voy adquiriendo.
 
----
+
 
 ## 💼 Proyectos
 
@@ -41,6 +41,7 @@ Sistema distribuido basado en microservicios independientes.
 - Despliegue con Docker y orquestación con Docker Compose.
 - Validación de endpoints con Postman.
 
+---
 
 ### 🛒 FUNKTION3 – Aplicación web en Laravel
 
@@ -55,7 +56,7 @@ Aplicación web con backend en Laravel orientada a la gestión de usuarios, prod
    
 ---
 
-🚧 Actualmente desarrollando nuevos proyectos y mejorando mi arquitectura backend.
+🚧 Actualmente desarrollando nuevos proyectos y mejorando día tras día.
 
 ---
 
@@ -125,6 +126,6 @@ Aplicación web con backend en Laravel orientada a la gestión de usuarios, prod
 
 ---
 
-👨‍💻 Desarrollo profesional
+## 👨‍💻 Desarrollo profesional
 
-Actualmente estoy comenzando mi trayectoria profesional como Junior FullStack Developer, mientras continúo ampliando mis conocimientos en desarrollo backend.
+Actualmente estoy empezando mi trayectoria profesional como Junior FullStack Developer, mientras continúo ampliando mis conocimientos.
