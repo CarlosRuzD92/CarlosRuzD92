@@ -26,6 +26,7 @@ Desarrollador backend con **Java, Spring Boot, Kotlin y Ktor**. He hecho las pr�
 - Optimización de la importación de plazas, evitando llamadas innecesarias a la GeoAPI.
 - Carga y revisión de datos abiertos de plazas de Irlanda, Países Bajos, Suecia y Grecia.
 - Vista 360°: investigación con marcadores y filtro de imágenes oficiales de Street View.
+- Frontend con HTML y CSS: páginas web de AsoPMR y Solmes y apartado de estadísticas del backoffice.
 - Plan de pruebas de la app y test de nuevas versiones.
 
 ---
