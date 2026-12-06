@@ -12,8 +12,6 @@
 
 Desarrollador backend con **Java, Spring Boot, Kotlin y Ktor**. He hecho las prácticas en **Solmes / AsoPMR**, en el backend de **Spot4Dis**, una app de aparcamiento para personas con movilidad reducida. Sigo desarrollando proyectos propios para reforzar lo que aprendo.
 
-🔎 Abierto a oportunidades como desarrollador backend junior.
-
 ---
 
 ## 💼 Experiencia
