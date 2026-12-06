@@ -27,7 +27,7 @@ Desarrollador backend con **Java, Spring Boot, Kotlin y Ktor**. He hecho las pr�
 - Carga y revisión de datos abiertos de plazas de Irlanda, Países Bajos, Suecia y Grecia.
 - Vista 360°: investigación con marcadores y filtro de imágenes oficiales de Street View.
 - Frontend con HTML y CSS: páginas web de AsoPMR y Solmes y remodelación visual del apartado de estadísticas del backoffice.
-- Apartado legal: políticas de privacidad y demás textos legales.
+- Apartado legal: políticas de privacidad y demás textos legales en otros idiomas.
 - Plan de pruebas de la app y test de nuevas versiones.
 
 ---
