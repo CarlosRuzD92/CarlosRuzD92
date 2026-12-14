@@ -1,6 +1,6 @@
 # 👋 ¡Hola! Soy Carlos Ruz Domingo
 
-**Desarrollador Backend** · Java · Spring Boot · Kotlin · Ktor
+**Desarrollador Backend** · Java · Spring Boot
 
 📍 Badalona (Barcelona), España\
 📬 [carlosruzd92@gmail.com](mailto:carlosruzd92@gmail.com)\
