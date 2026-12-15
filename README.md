@@ -1,33 +1,28 @@
 # 👋 ¡Hola! Soy Carlos Ruz Domingo
 
-**Desarrollador Backend** · Java · Spring Boot
+**Desarrollador de software orientado al backend** con Java y Spring Boot. En mis prácticas en Solmes/AsoPMR he trabajado en la API REST de tres apps (Spot4Dis, Cop4Dis y Mapper) con Kotlin, Ktor y PostgreSQL.
+Busco un equipo donde aportar lo aprendido en proyectos reales, con ganas de seguir creciendo profesionalmente.
 
-📍 Badalona (Barcelona), España\
-📬 [carlosruzd92@gmail.com](mailto:carlosruzd92@gmail.com)\
-🔗 [LinkedIn](https://www.linkedin.com/in/carlosruzd92/)
-
----
-
-## 🚀 Sobre mí
-
-Desarrollador de software orientado al backend con **Java y Spring Boot**. En mis prácticas en **Solmes/AsoPMR** he trabajado sobre todo en la API REST de **Spot4Dis** con **Kotlin, Ktor y PostgreSQL**, y también en tareas de frontend. Actualmente sigo especializándome en Java en **IT Academy** y busco incorporarme a un equipo de desarrollo.
-
+ 
+📍 Badalona (Barcelona) · 📬 [carlosruzd92@gmail.com](mailto:carlosruzd92@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/carlosruzd92)
+ 
 ---
 
 ## 💼 Experiencia
 
-### Solmes / AsoPMR — Desarrollador Backend en prácticas
+**Desarrollador Backend en prácticas · Solmes / AsoPMR** (mayo – diciembre 2026)
+ 
+He trabajado en la API REST que da servicio a tres apps (**Spot4Dis**, **Cop4Dis** y **Mapper**) con **Kotlin, Ktor y PostgreSQL**:
+ 
+- Desarrollo backend de **Spot4Dis** con **Kotlin**, **Ktor**, **PostgreSQL/PostGIS** y **Flyway**: 27 PRs fusionados, con tests de integración.
+- Optimización de la **importación masiva de plazas** con corrutinas: de 102 s a 6,8 s por cada 100 plazas.
+- **Circuit breaker** y límites de cuota para las APIs de geocodificación (Google y LocationIQ).
+- Backend de **Cop4Dis**, la app de la policía local: consulta de tarjetas PMR, propuestas de plazas con fotos e importación de CSV.
+- Backend y backoffice (**React/TypeScript**) de **Spot4Dis Mapper**: modelo de datos geoespacial, importación GPX y gestión de proyectos.
+- Vista **Street View** con marcadores 3D en la app Android (Compose) e iOS (Swift).
+- Trabajo en equipo con **Scrum** y revisión de código (17 PRs revisados).
 
-*Mayo 2026 – Diciembre 2026*
-
-- Desarrollo en la API REST de **Spot4Dis** con **Kotlin, Ktor y PostgreSQL** en **Google Cloud**.
-- Optimización de la importación de plazas, evitando llamadas innecesarias a la GeoAPI.
-- Carga y revisión de datos abiertos de plazas de Irlanda, Países Bajos, Suecia y Grecia.
-- Vista 360°: investigación con marcadores y filtro de imágenes oficiales de Street View.
-- Frontend con HTML y CSS: páginas web de AsoPMR y Solmes y remodelación visual del apartado de estadísticas del backoffice.
-- Apartado legal: políticas de privacidad y demás textos legales en otros idiomas.
-- Plan de pruebas de la app y test de nuevas versiones.
-
+> El código de la empresa es privado; aquí abajo tienes mis proyectos personales.
 ---
 
 ## 🧩 Proyectos
@@ -67,7 +62,7 @@ Jesuïtes Educació – UOC (online) · *Septiembre 2023 – Diciembre 2026*
 - **Cibernarium (Barcelona Activa):** Docker para principiantes: virtualización, contenedores y orquestación en la nube (16 h).
 - **Cibernarium (Barcelona Activa):** Frontend para principiantes: HTML, CSS y Bootstrap (15 h).
 - **Cibernarium (Barcelona Activa):** Git y GitHub para principiantes (3 h).
-
+ 
 ---
 
 ## 🛠 Tecnologías
@@ -85,6 +80,8 @@ Jesuïtes Educació – UOC (online) · *Septiembre 2023 – Diciembre 2026*
 ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
 ![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=flat&logo=junit5&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat&logo=flyway&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat&logo=gradle&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
 
 **Bases de datos**
@@ -93,34 +90,28 @@ Jesuïtes Educació – UOC (online) · *Septiembre 2023 – Diciembre 2026*
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 
-**Cloud y herramientas**
+**Frontend básico**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+
+**Herramientas**
 
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat&logo=intellijidea&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=flat&logo=eclipseide&logoColor=white)
-
-**Frontend básico**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
-
-**Otros lenguajes (nivel básico)**
-
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![C# (.NET)](https://img.shields.io/badge/C%23%20%28.NET%29-512BD4?style=flat&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellijidea&logoColor=white)
+![Scrum](https://img.shields.io/badge/Scrum-6DB33F?style=flat)
+ 
 ---
 
 ## 🌍 Idiomas
 
 - **Español:** nativo.
 - **Catalán:** nativo.
-- **Inglés:** oral básico; escrito intermedio (en mejora continua).
+- **Inglés:** B1.1 certificado; conversación en desarrollo.
